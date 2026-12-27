@@ -1,77 +1,139 @@
-"""Sorry I'm Late: the one-line excuse contest.
+"""Sorry I'm Late: the one-line excuse contest -- round 2 rewrite.
 
-The judge, in order: (1) a genuine excuse for replying late, clean of
-links, handles and personal details; (2) surprise or a fresh angle,
-never a dead phone, a lost signal or a known meme retold; (3) snaps
-off in a single breath, comfortably inside the 160-character cap, with
-nothing padded at the tail; (4) lightly plausible, so a reader grins
-and half believes the delay; (5) begs to be screenshotted and stolen.
-A wink of plausibility beats a tall tale; plain words carrying a
-strange idea can beat a long story.
+Round 1 scored 47.4% (1222/1981), far below the ~69-70% paid
+cutoff, so this is a change of angle, not a polish. The old line
+("...sat down to reply like an adult, and promptly became
+furniture") failed on three counts: the punch was an abstract
+transformation, there were no stakes or specific shame, and the
+setup spent most of the breath before anything funny happened.
 
-Drafts written from different angles, then judged pairwise:
+The judge, in order: (1) a genuine excuse for replying late, clean
+of links, handles and personal details; (2) surprise or a fresh
+angle, never a dead phone, a lost signal, fell asleep, "replied
+in my head" or a known meme retold; (3) snaps off in a single
+breath inside the 160-character cap; (4) lightly plausible, so a
+reader grins and half believes the delay; (5) begs to be
+screenshotted and stolen. Lessons carried in: a specific second
+turn, and a personal punch in the final word with nothing after
+it.
 
-1. Furniture (chosen): "Sorry, I read this standing up, sat down to
-   reply like an adult, and promptly became furniture."
-   Genuine excuse, fresh transformation, one breath, half believable
-   (sitting down really is where replies go to die), and the last
-   word is the punch. The second turn is specific and personal:
-   the intention was adult and proper, the outcome was upholstery.
-   First draft said "opened this" and "immediately"; testing read
-   it aloud and both were weaker -- "read this" is how people talk
-   about a message, and "promptly" borrows the brisk, competent
-   tone of the adult he meant to be, which makes the demotion to
-   furniture land harder. "Became a piece of furniture" was also
-   tried and cut: the bare category noun is blunter and funnier,
-   and every word before the punch must earn its place.
-2. Vanity: "Sorry, my reply was ready hours ago; I was just waiting
-   to send it from somewhere more interesting than my couch."
-   Stealable and self-incriminating, but "hours ago" invites the
-   question of why now, and the couch ending is softer than
-   becoming furniture outright.
-3. Family trap: "Sorry, I opened this at my mum's and she picked
-   that moment to show me 400 photos of a neighbour's new fence."
-   Specific and visual, but the parent-with-photos trope is well
-   worn and it only excuses one afternoon, not a long silence.
-4. Meeting: "Sorry, I read this in a meeting, nodded at the wrong
-   person, and somehow left owning a project."
-   Real stakes and a strong last word, but it never quite explains
-   why the reply itself stayed unsent after the meeting ended.
-5. Accidental mystery: "Sorry, I deleted my first reply for
-   sounding too keen and spent three days being mysterious by
-   accident."
-   Relatable dating anxiety, yet the funniest word ("mysterious")
-   lands mid-line and the tail ("by accident") only explains it.
-6. Soup: "Sorry, I read this carrying soup upstairs and refused
-   to die for a text."
-   The snappiest of the set, but it excuses a minute, not a delay,
-   and the refusal makes the sender the butt of the joke.
-7. Mental inbox: "Sorry, I put this in my mental inbox, which is
-   just a chair where clothes go to disappear."
-   A sticky image, but it is a metaphor about forgetting rather
-   than an excuse a person would actually send.
-8. Morning-me: "Sorry, I saw this at 2am and left it for morning-me;
-   morning-me has filed a formal complaint."
-   Personified self is familiar territory and the complaint beat
-   needs a second sentence's worth of setup to land.
+Seventeen fresh candidates, scored on excuse / surprise / one
+breath / plausible / stealable, then judged pairwise:
 
-Killed on sight, per the brief: dead phone, lost signal, fell
-asleep, "replied in my head", notification buried, busy week. Each
-is either named as stale by the judge or is the first idea every
-other entrant also had.
+1. Tone misread (chosen): "Sorry, I read this in a tone you
+   weren't using, got offended, and spent three days forgiving
+   you for my own imagination."
+   Genuine excuse with a built-in duration (three days), a fresh
+   angle nobody's first idea reaches, one flowing breath, and
+   painfully plausible -- everyone has read a text in the wrong
+   tone. The second turn is specific (he got offended at a voice
+   that never existed) and the personal punch lands in the final
+   word: the culprit is his own imagination, yet the recipient
+   is the one being forgiven. That playful reversal implicates
+   the reader, which is what makes it stealable.
+2. Too-honest draft: "Sorry, my first reply was honest; I've
+   spent three days editing it into something that lets me keep
+   my friends."
+   Real stakes and very stealable, but pairwise it loses to the
+   tone line: "friends" is a softer final word than
+   "imagination", and the joke stays self-contained instead of
+   pulling the recipient in.
+3. Voice note: "Sorry, I tried a voice note, heard my own voice
+   played back, and went into hiding."
+   Specific shame, clean final punch, but voice notes are less
+   universal than misreading a tone, and it explains hiding
+   better than it explains this particular silence.
+4. Therapy loop: "Sorry, I was going to reply after therapy, but
+   we spent the session on why I don't reply."
+   A neat closed loop, yet the structure feels like a known
+   joke shape, and it only works for senders in therapy.
+5. Apology snowball: "Sorry, I left this one day too long, and
+   then the apology needed its own apology, so I panicked and
+   added a third day."
+   The most plausible of the set and nicely escalating, but the
+   final words explain the mechanism instead of punching, and
+   snowballing apologies are well-trodden ground.
+6. Mum's opinions: "Sorry, I opened this next to my mum, and now
+   she has opinions about us."
+   The shortest snap here and "us" is a great last word, but it
+   never explains a multi-day delay -- mum's opinions are a
+   reason to reply faster, not slower.
+7. Wrong person: "Sorry, I did reply instantly, just to the
+   wrong person, and now I owe a stranger an explanation and you
+   an apology."
+   Real embarrassment and a good twist, but the tail splits the
+   punch across two debts and ends on the soft word "apology".
+8. Better self: "Sorry, I was waiting to become someone with a
+   better answer, and he is running late too."
+   Charming meta-turn, but waiting-to-be-interesting was round
+   1's runner-up angle; re-running a cousin of it is not the
+   total change of angle this round needs.
+9. Chore hijack: "Sorry, I opened this while changing a
+   lightbulb and somehow ended up repainting the kitchen."
+   Visual escalation, but repainting a kitchen is a tall tale
+   where the judge wants a wink of plausibility.
+10. Research hole: "Sorry, your question deserved research, so I
+    fell down a hole and now know everything except the answer."
+    Strong final word, but it assumes the message was a question
+    and the rabbit-hole beat is familiar.
+11. Cat manager: "Sorry, my cat sat on my phone, archived this,
+    and has been managing my social life ever since."
+    Cute, but pet-on-phone is a stock excuse and "ever since"
+    trails off instead of punching.
+12. Good-news pairing: "Sorry, I was waiting until I had good
+    news to attach to this reply; the news declined to
+    participate."
+    Personified news is fresh, yet the setup is long and the
+    delay it excuses feels invented rather than lived.
+13. Witty draft: "Sorry, I drafted something witty, laughed at
+    it myself, and felt I'd already had the conversation."
+    Relatable, but it drifts toward the banned "replied in my
+    head" family and the laugh is reported, not felt.
+14. Haircut: "Sorry, I read this mid-haircut, couldn't move, and
+    by the time I could, the reply needed a backstory."
+    "Backstory" is a fine last word, but a haircut excuses an
+    hour and the snowball half repeats candidate 5.
+15. Fridge standoff: "Sorry, I read this in front of the open
+    fridge, forgot why I was there, and the fridge and I have
+    been in a standoff since."
+    A sticky image with no real stakes; the fridge wins nothing
+    and neither does the line.
+16. Plant guilt: "Sorry, I opened this watering my plants and
+    one of them looked so disappointed I had to fix my whole
+    life first."
+    Sweet, but "fix my whole life" is the same abstract
+    transformation that sank round 1's furniture.
+17. Neighbour escalation: "Sorry, my neighbour borrowed my
+    charger, then my ladder, then my entire weekend."
+    Clean triple beat, but the charger drags it toward the
+    banned dead-phone family and the neighbour carries the joke
+    instead of the sender's shame.
 
-The winner stacks two moves: a specific, recognisable habit
-(sitting down to reply "properly") and a status reversal in the
-final word, where the would-be adult demotes himself to furniture.
-Nothing follows the punch, so the line ends exactly where the
-laugh does.
+Killed on sight, per the brief and round 1's lesson: dead phone,
+lost signal, fell asleep, "replied in my head", notification
+buried, busy week, and any abstract transformation with no
+stakes -- that last one is exactly what scored 47.4%.
+
+Why the winner beats the old line: the setup is a behaviour
+every texter recognises instead of a scene being staged, the
+delay has a stated length and a shameful cause, the recipient
+is playfully accused and forgiven in the same breath, and the
+final word names the real culprit -- his own imagination.
+Nothing follows the punch, so the line ends where the laugh
+does. Polish notes: "tone" over "angry voice" (it is the exact
+word people use about texts, and shorter); "spent three days
+forgiving" over "needed three days to forgive" (active and
+absurd -- forgiving as a multi-day project); "my own
+imagination" over "my imagination" (the added "own" sharpens
+the personal punch without moving it off the final word).
 """
 
 import os
 
 LINE = (
-    "Sorry, I read this standing up, sat down to reply like an "
-    "adult, and promptly became furniture."
+    "Sorry, I read this in a tone you weren't using, got "
+    "offended, and spent three days forgiving you for my own "
+    "imagination."
 )
 
 # The gate accepts 1 to 160 characters of UTF-8, not only whitespace.
